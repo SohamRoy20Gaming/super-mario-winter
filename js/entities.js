@@ -226,14 +226,14 @@ class Mario {
     if (type === 'mushroom') {
       if (this.state === 'small') {
         this.state = 'super';
-        this.y -= 16;
-        this.h = 32;
+        this.y -= 12;
+        this.h = 28;
         Sound.playPowerupCollect();
       }
     } else if (type === 'flower') {
       if (this.state === 'small') {
-        this.y -= 16;
-        this.h = 32;
+        this.y -= 12;
+        this.h = 28;
       }
       this.state = 'frost';
       Sound.playPowerupCollect();
@@ -254,7 +254,7 @@ class Mario {
 
     if (this.isSuper) {
       this.state = 'small';
-      this.y += 16;
+      this.y += 12;
       this.h = 16;
       this.invulnerableTimer = 120; // 2 seconds flashing grace
       Sound.playBlockBump();
@@ -500,7 +500,8 @@ class Mario {
 
     const sprite = Sprites.get(spriteName);
     if (sprite) {
-      ctx.drawImage(sprite, 0, 0);
+      const drawOffsetX = (this.isSuper && !this.isDead) ? -1 : 0;
+      ctx.drawImage(sprite, drawOffsetX, 0);
     }
 
     ctx.restore();
