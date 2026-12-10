@@ -2,9 +2,9 @@
 
 A classic 8-bit Mario platformer reimagined in a magical winter setting. Built with vanilla HTML5 Canvas, modern JavaScript, and the Web Audio API with zero external dependencies.
 
-![Super Mario Winter](https://img.shields.io/badge/Theme-Winter%20%26%20Holiday-blue?style=for-the-badge&logo=snowflake)
-![Platform](https://img.shields.io/badge/Platform-Web%20%2F%20HTML5%20Canvas-green?style=for-the-badge)
-![Audio](https://img.shields.io/badge/Audio-Procedural%20Web%20Audio-orange?style=for-the-badge)
+![Super Mario Winter](https://img.shields.io/badge/Theme-Winter%20%26%20Holiday-blue?style=for-the-badge&logo=snowflake&logoColor=white)
+![Platform](https://img.shields.io/badge/Platform-Web%20%2F%20HTML5%20Canvas-green?style=for-the-badge&logo=html5&logoColor=white)
+![Audio](https://img.shields.io/badge/Audio-Procedural%20Web%20Audio-orange?style=for-the-badge&logo=soundcharts&logoColor=white)
 
 ---
 
