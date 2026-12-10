@@ -19,14 +19,14 @@ class SpriteEngine {
       SKY_NIGHT_TOP: '#050c1a',
       SKY_NIGHT_BOT: '#1b2a47',
       SKY_CAVE: '#080e1e',
-      
+
       // Snow & Ice
       SNOW_WHITE: '#ffffff',
       SNOW_SHADOW: '#d0e1fd',
       ICE_LIGHT: '#a0e4f1',
       ICE_DEEP: '#48cae4',
       ICE_DARK: '#0077b6',
-      
+
       // Winter Mario
       MARIO_RED: '#e63946',
       MARIO_DARK_RED: '#b71c1c',
@@ -38,12 +38,12 @@ class SpriteEngine {
       MARIO_BOOTS: '#3d2614',
       MARIO_WHITE_TRIM: '#f1faee',
       MARIO_GLOVES: '#5e412f',
-      
+
       // Frost Mario
       FROST_CYAN: '#00f5d4',
       FROST_BLUE: '#00bbf9',
       FROST_WHITE: '#ffffff',
-      
+
       // Enemies
       GOOMBA_BROWN: '#8d5b4c',
       GOOMBA_DARK: '#5c3a21',
@@ -51,50 +51,50 @@ class SpriteEngine {
       EARMUFF_CYAN: '#48cae4',
       SCARF_RED: '#d90429',
       SCARF_GREEN: '#2b9348',
-      
+
       KOOPA_GREEN: '#38b000',
       KOOPA_YELLOW: '#ffdd00',
       KOOPA_BLUE: '#0096c7',
       KOOPA_BEANIE: '#f72585',
       KOOPA_POMPOM: '#ffffff',
-      
+
       PIRANHA_RED: '#e63946',
       PIRANHA_LIP: '#ffffff',
       PIRANHA_GREEN: '#2d6a4f',
-      
+
       BOWSER_GREEN: '#2d6a4f',
       BOWSER_SHELL: '#1b4332',
       BOWSER_SPIKE: '#e0fbfc',
       BOWSER_SKIN: '#ffb703',
       BOWSER_HAIR: '#fb8500',
-      
+
       // Blocks & Scenery
       GROUND_TOP: '#ffffff',
       GROUND_EARTH: '#6f4e37',
       GROUND_EARTH_DARK: '#4a2f1b',
       GROUND_ICE: '#22577a',
       GROUND_ICE_DARK: '#13315c',
-      
+
       GIFT_GOLD: '#ffb703',
       GIFT_LIGHT: '#ffe49e',
       GIFT_DARK: '#d48b00',
       GIFT_RIBBON: '#d90429',
-      
+
       BRICK_RED: '#9d0208',
       BRICK_DARK: '#6a040f',
       BRICK_MORTAR: '#e0fbfc',
-      
+
       PIPE_GREEN: '#1b4332',
       PIPE_LIGHT_GREEN: '#40916c',
       PIPE_RIM_SNOW: '#ffffff',
       CANDY_RED: '#e63946',
       CANDY_WHITE: '#f8f9fa',
-      
+
       // Collectibles
       COIN_GOLD: '#ffbe0b',
       COIN_LIGHT: '#fff3b0',
       COIN_DARK: '#d48b00',
-      
+
       WOOD_LOG: '#583101',
       WOOD_DARK: '#3a1f04',
       WINDOW_GLOW: '#ffea00'
@@ -163,8 +163,8 @@ class SpriteEngine {
       "..RRRRRRRRR.....",
       "..WWWWWWWWW.....",
       "...BBBWBBB......",
+      "...BBB.BBB......",
       "..FFFB.BFFF.....",
-      "..FFFF.FFFF.....",
       "..FFFF.FFFF....."
     ];
 
@@ -183,8 +183,8 @@ class SpriteEngine {
       ".GRRRRRRRRRG....",
       "..WWWWWWWWW.....",
       "....BBBB........",
+      "....BBBB........",
       "...FFFF.........",
-      "...FFFFF........",
       "...FFFFF........"
     ];
 
@@ -203,8 +203,8 @@ class SpriteEngine {
       ".GRRRRRRRRRG....",
       "..WWWWWWWWW.....",
       "...BB...BB......",
+      "...BB...BB......",
       "..FFFF...FFF....",
-      "..FFFFF..FFFF...",
       "..FFFFF..FFFF..."
     ];
 
@@ -223,8 +223,8 @@ class SpriteEngine {
       "..RRRRRRRRRG....",
       "..WWWWWWWWW.....",
       "...BBBBBBB......",
+      "...BBB.BBB......",
       "..FFFF.FFFF.....",
-      ".FFFF...FFFF....",
       ".FFFF...FFFF...."
     ];
 
@@ -243,8 +243,8 @@ class SpriteEngine {
       ".GRRRRRRRRR.....",
       "..WWWWWWWWW.....",
       "...BBBB.B.......",
+      "...BBBB.B.......",
       "..FFFF.FFFF.....",
-      "........FFF.....",
       "........FFF....."
     ];
 
@@ -298,11 +298,12 @@ class SpriteEngine {
       ".....WRRRRW.....",
       ".....WRRRRRW....",
       ".....WRRRRRRW...",
+      ".....WRRRRRRW...",
       ".....HHHHSH.....",
+      "....HSHSSSH.....",
       "....HSHSSSH.....",
       "....HSHHSSSH....",
       "....HSSSSHH.....",
-      ".....SSSSSS.....",
       ".....SSSSSS.....",
       "....WWWWWWWW....",
       "...WRRRRWRRRW...",
@@ -313,16 +314,15 @@ class SpriteEngine {
       "....RRRRRRRR....",
       "....RRRRRRRR....",
       "....RRRRRRRR....",
+      "....RRRRRRRR....",
       "....WWWWWWWW....",
       "....BBBBBBBB....",
       "....BBBBBBBB....",
-      "....BBBBBBBB....",
       "...BBBB..BBBB...",
       "...BBBB..BBBB...",
       "...BBBB..BBBB...",
       "...BBBB..BBBB...",
       "...BBBB..BBBB...",
-      "..FFFFF..FFFFF..",
       "..FFFFF..FFFFF..",
       "..FFFFF..FFFFF..",
       "..FFFFF..FFFFF.."
@@ -333,31 +333,31 @@ class SpriteEngine {
       ".....WRRRRW.....",
       ".....WRRRRRW....",
       ".....WRRRRRRW...",
+      ".....WRRRRRRW...",
       ".....HHHHSH.....",
+      "....HSHSSSH.....",
       "....HSHSSSH.....",
       "....HSHHSSSH....",
       "....HSSSSHH.....",
-      ".....SSSSSS.....",
       ".....SSSSSS.....",
       "....WWWWWWWW....",
       "...WRRRRWRRRW...",
       "..GWRRRRWRRRW...",
       "..G.RRRRRRRR....",
-      "..G.RRRRRRRR....",
+      "..G.RRRRRRRR.G..",
       "....RRRRRRRR.G..",
-      "....RRRRRRRR.G..",
+      "....RRRRRRRR....",
+      "....RRRRRRRR....",
       "....RRRRRRRR....",
       "....RRRRRRRR....",
       "....WWWWWWWW....",
       "....BBBBBBBB....",
       "....BBBBBBBB....",
-      "....BBBBBBBB....",
-      "....BBBB..BBB...",
-      "....BBBB...BB...",
-      "....BBBB........",
+      "....BBBB.BBB....",
+      "....BBBB..FF....",
+      "....BBBB..FFF...",
       "...BBBBB........",
       "...BBBBB........",
-      "..FFFFFF........",
       "..FFFFFF........",
       "..FFFFFF........",
       "..FFFFFF........"
@@ -368,31 +368,31 @@ class SpriteEngine {
       ".....WRRRRW.....",
       ".....WRRRRRW....",
       ".....WRRRRRRW...",
+      ".....WRRRRRRW...",
       ".....HHHHSH.....",
+      "....HSHSSSH.....",
       "....HSHSSSH.....",
       "....HSHHSSSH....",
       "....HSSSSHH.....",
-      ".....SSSSSS.....",
       ".....SSSSSS.....",
       "....WWWWWWWW....",
       "...WRRRRWRRRW...",
       "...WRRRRWRRRWG..",
       "....RRRRRRRR.G..",
-      "....RRRRRRRR.G..",
+      "..G.RRRRRRRR.G..",
       "..G.RRRRRRRR....",
-      "..G.RRRRRRRR....",
+      "....RRRRRRRR....",
+      "....RRRRRRRR....",
       "....RRRRRRRR....",
       "....RRRRRRRR....",
       "....WWWWWWWW....",
       "....BBBBBBBB....",
-      "....BBBBBBBB....",
       "...BBBB..BBBB...",
       "...BBBB..BBBB...",
       "..BBBB....BBBB..",
       "..BBBB....BBBB..",
       ".BBBB......BBBB.",
       ".BBBB......BBBB.",
-      ".FFFF......FFFF.",
       ".FFFF......FFFF.",
       "FFFFF......FFFFF",
       "FFFFF......FFFFF"
@@ -403,11 +403,12 @@ class SpriteEngine {
       ".....WRRRRW.....",
       ".....WRRRRRW....",
       ".....WRRRRRRW...",
+      ".....WRRRRRRW...",
       ".....HHHHSH.....",
+      "....HSHSSSH.....",
       "....HSHSSSH.....",
       "....HSHHSSSH....",
       "....HSSSSHH.....",
-      ".....SSSSSS.....",
       ".....SSSSSS.....",
       "....WWWWWWWW....",
       "..GWRRRRWRRRW...",
@@ -424,13 +425,12 @@ class SpriteEngine {
       "..BBBB..BBBB....",
       "..BBBB..BBBB....",
       "..BBBB...BBBB...",
-      "..BBBB...BBBB...",
-      ".BBBBB...BBBBB..",
-      ".BBBBB...BBBBB..",
-      ".FFFF.....FFFF..",
-      ".FFFF.....FFFF..",
-      ".FFFFF...FFFFF..",
-      ".FFFFF...FFFFF.."
+      ".BBBBB...BBBB...",
+      ".FFFFF...BBBBB..",
+      ".FFFFF...BBBBB..",
+      ".........FFFFF..",
+      ".........FFFFF..",
+      ".........FFFFF.."
     ];
 
     const superCrouch = [
@@ -444,13 +444,13 @@ class SpriteEngine {
       "................",
       "................",
       "................",
-      "................",
-      "................",
       "......WWWW......",
       ".....WRRRRW.....",
       ".....WRRRRRW....",
+      ".....WRRRRRRW...",
       ".....HHHHSH.....",
       "....HSHSSSH.....",
+      "....HSHHSSSH....",
       "....HSSSSHH.....",
       ".....SSSSSS.....",
       "....WWWWWWWW....",
@@ -458,14 +458,14 @@ class SpriteEngine {
       "..GWRRRRWRRRWG..",
       "..G.RRRRRRRR.G..",
       "....RRRRRRRR....",
+      "....RRRRRRRR....",
       "....WWWWWWWW....",
-      "....BBBBBBBB....",
-      "....BBBBBBBB....",
-      "..FFFFFFFFFFFF..",
-      "..FFFFFFFFFFFF..",
-      "..FFFFFFFFFFFF..",
-      "..FFFFFFFFFFFF..",
-      "..FFFFFFFFFFFF.."
+      "...BBBBBBBBBB...",
+      "...BBBB..BBBB...",
+      "..BBBB....BBBB..",
+      "..FFFFF..FFFFF..",
+      "..FFFFF..FFFFF..",
+      "..FFFFF..FFFFF.."
     ];
 
     const makeSuper = (matrix, customPalette = superPalette) => {
